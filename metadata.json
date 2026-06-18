@@ -1,0 +1,6 @@
+{
+  "name": "Parking Marketplace",
+  "description": "A high-fidelity two-sided peer-to-peer parking marketplace prototype with search, booking flow, message center, and host dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

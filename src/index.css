@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-brand-navy: #1A1F36;
+  --color-brand-mint: #00C896;
+  --color-brand-amber: #F5A623;
+  --color-brand-red: #E84040;
+  --color-brand-surface: #F7F8FC;
+  --color-brand-muted: #8B92A5;
+}
+
+/* Base custom styles to provide premium feel */
+body {
+  font-family: var(--font-sans);
+  background-color: #0E111E;
+  color: #F7F8FC;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar hiding helper */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
